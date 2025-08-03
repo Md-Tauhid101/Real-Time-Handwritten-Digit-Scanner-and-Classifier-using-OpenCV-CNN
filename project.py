@@ -113,7 +113,7 @@ while True:
             
             # Draw rectangle around the digit
             cv.rectangle(img, (x,y), (x+w, y+h), (0,255,0), 2)
-            # cv.imshow("Digit", img)
+            cv.imshow("Digit", img)
         
     if cv.waitKey(1) & 0xFF == ord("s"):
         # save the digit image
